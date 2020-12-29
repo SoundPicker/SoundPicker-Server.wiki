@@ -80,8 +80,18 @@
 {email, password}
 
 // response
-{token, nickname}
+{token}
 ```
+### GET /user/nickname
+: 닉네임 조회
+```js
+// request
+{token}
+
+// response
+{nickname}
+```
+
 ### PUT /user/logout
 : 로그아웃
 ```js
@@ -96,4 +106,6 @@
 {email, nickname, tests:[title,description]}
 ```
 
-TODO : 카테고리 소속 테스트 조회
+### TODO
+* 카테고리 소속 테스트 조회
+* 이런 테스트는 어떠세요?
