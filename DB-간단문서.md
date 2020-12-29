@@ -1,5 +1,3 @@
-# db 간단 스키마
-
 ## user
 * user_id : INT(11)
 * email : VARCHAR(50)
