@@ -1,21 +1,22 @@
 ## user
-* user_id : INT(11)
+* id : INT(11)
 * email : VARCHAR(50)
 * password : VARCHAR(200)
 * nickname : VARCHAR(50)
 
 ## test
-* test_id : INT(11)
-* category_id : INT(11)
-* user_id : INT(11)
+* id : INT(11)
+* CategoryId : INT(11)
+* UserId : INT(11)
 * title : VARCHAR(50)
 * description : VARCHAR(200)
 * questionCount : INT(11)
 * visitCount : INT(11)
+* hidden : TINYINT(1)
 
 ## question
-* question_id : INT(11)
-* test_id : INT(11)
+* id : INT(11)
+* TestId : INT(11)
 * hint : VARCHAR(50)
 * answer : VARCHAR(200)
 * thumbnailUrl : VARCHAR(512)
@@ -27,7 +28,7 @@
 * answerStartsFrom : INT(11)
 
 ## category
-* category_id : INT(11)
+* id : INT(11)
 * thumbnailUrl : VARCHAR(512)
 * description : VARCHAR(200)
 
