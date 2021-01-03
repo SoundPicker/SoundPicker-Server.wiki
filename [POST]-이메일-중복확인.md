@@ -1,1 +1,19 @@
-ㄹ
+## 회원가입
+| METHOD  | PATH |
+| :------ | :--: | 
+|   POST   | /user/verify/email | 
+
+### 📌REQUEST BODY
+```
+{
+    "email": "test@email.com"
+}
+```
+### 📌RESPONSE BODY
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "이미 존재하는 이메일 입니다."
+}
+```
