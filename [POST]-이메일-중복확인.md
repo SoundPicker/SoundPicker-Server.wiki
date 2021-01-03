@@ -1,4 +1,4 @@
-## 회원가입
+## 이메일 중복확인
 | METHOD  | PATH |
 | :------ | :--: | 
 |   POST   | /user/verify/email | 
