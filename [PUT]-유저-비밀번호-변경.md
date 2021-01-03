@@ -14,7 +14,6 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjEsImlhdCI6MTYwOTY5MzE4MywiZXhwIjo
 }
 ```
 ### 📌RESPONSE BODY
-성공
 ```
 {
     "status": 200,
