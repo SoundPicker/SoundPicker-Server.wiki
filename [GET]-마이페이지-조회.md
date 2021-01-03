@@ -1,4 +1,4 @@
-## 로그인
+## 마이페이지
 | METHOD  | PATH |
 | :------ | :--: | 
 |   GET   | /user/mypage | 
