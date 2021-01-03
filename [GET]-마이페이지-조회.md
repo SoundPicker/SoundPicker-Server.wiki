@@ -2,9 +2,8 @@
 | METHOD  | PATH |
 | :------ | :--: | 
 |   GET   | /user/mypage | 
-### 📌HEADERS
+### 📌HEADERS -jwt
 ```
-JWT:
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjEsImlhdCI6MTYwOTY5MzE4MywiZXhwIjoxNjEwNTU3MTgzLCJpc3MiOiJzb3VuZFBpY2tlciJ9.kH5Tat0t-uG-WjJpeuI6JmKNwFTzYPQxy_hFYCelW-g
 ```
 ### 📌REQUEST BODY
