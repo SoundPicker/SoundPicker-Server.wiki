@@ -3,7 +3,7 @@
 | :------ | :--: | 
 |   POST   | /user/signin | 
 
-### 📌VIEW CAPTURE
+### 📌VIEW
 <img width="500" src="https://user-images.githubusercontent.com/66619693/103510357-720f2700-4ea8-11eb-9aa1-a89739821d93.PNG">
 
 ### 📌REQUEST BODY
