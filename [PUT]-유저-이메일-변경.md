@@ -23,7 +23,8 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYwOTc2MTkyMCwiZXhwIjo
         "id": 31,
         "email": "sapiens@email.com"
     }
-}```
+}
+```
 실패-already exists
 ```
 {
