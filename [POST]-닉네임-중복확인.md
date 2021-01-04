@@ -6,7 +6,7 @@
 ### 📌REQUEST BODY
 ```
 {
-    "nickname": "테스트유저"
+    "nickname": "사픽"
 }
 ```
 ### 📌RESPONSE BODY
