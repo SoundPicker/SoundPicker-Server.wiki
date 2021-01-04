@@ -3,6 +3,9 @@
 | :------ | :--: | 
 |   GET   | /main | 
 
+### 📌VIEW CAPTURE
+<img width="300" src="https://user-images.githubusercontent.com/66619693/103538582-cd0d4200-4ed9-11eb-9a5d-c1bbcfc109c7.PNG">
+
 ### 📌RESPONSE BODY
 ```
 {
