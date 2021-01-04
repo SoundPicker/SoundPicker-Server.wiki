@@ -3,7 +3,7 @@
 | :------ | :--: | 
 |   POST   | /test/ | 
 
-### 📌VIEW CAPTURE
+### 📌VIEW
 <img width="500" src="https://user-images.githubusercontent.com/66619693/103510930-71c35b80-4ea9-11eb-9761-01ce6d1c12c9.PNG">
 
 ### 📌HEADERS - jwt
