@@ -4,12 +4,12 @@
 |   PUT   | /user/email | 
 ### 📌HEADERS - jwt
 ```
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjEsImlhdCI6MTYwOTY5MzE4MywiZXhwIjoxNjEwNTU3MTgzLCJpc3MiOiJzb3VuZFBpY2tlciJ9.kH5Tat0t-uG-WjJpeuI6JmKNwFTzYPQxy_hFYCelW-g
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYwOTc2MTkyMCwiZXhwIjoxNjEwNjI1OTIwLCJpc3MiOiJzb3VuZFBpY2tlciJ9.xNOlbFSDFCzQOoYysxz-7yRhIcO_yyMpKY6uEjTPLTQ
 ```
 ### 📌REQUEST BODY
 ```
 {
-    "email": "test_changed@email.com"
+    "email": "sapiens@email.com"
 }
 ```
 ### 📌RESPONSE BODY
@@ -20,11 +20,10 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjEsImlhdCI6MTYwOTY5MzE4MywiZXhwIjo
     "success": true,
     "message": "이메일 변경 성공",
     "data": {
-        "id": 21,
-        "email": "test_changed@email.com"
+        "id": 31,
+        "email": "sapiens@email.com"
     }
-}
-```
+}```
 실패-already exists
 ```
 {
