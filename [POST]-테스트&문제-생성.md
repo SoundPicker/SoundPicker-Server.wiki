@@ -8,23 +8,38 @@
 
 ### 📌HEADERS - jwt
 ```
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjEsImlhdCI6MTYwOTY5MzE4MywiZXhwIjoxNjEwNTU3MTgzLCJpc3MiOiJzb3VuZFBpY2tlciJ9.kH5Tat0t-uG-WjJpeuI6JmKNwFTzYPQxy_hFYCelW-g
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYwOTc2MTkyMCwiZXhwIjoxNjEwNjI1OTIwLCJpc3MiOiJzb3VuZFBpY2tlciJ9.xNOlbFSDFCzQOoYysxz-7yRhIcO_yyMpKY6uEjTPLTQ
 ```
 ### 📌REQUEST BODY
 ```
  {
-     "title":"태연",
-    "description":"태연 첫 솔로앨범",
+    "title":"레드벨벳 노래 모음",
+    "description":"레벨레벨",
     "CategoryId":1,
     "questions":[
         {
             "questionNumber":1,
-            "questionYoutubeURL":"4OrCA1OInoo",
+            "questionYoutubeURL":"uR8Mrt1IpXg",
             "questionStartsfrom":5,
-            "hint":"I",
-            "answer":"I",
-            "answerYoutubeURL":"4OrCA1OInoo",
-            "answerStartsfrom":5
+            "hint":"미친사람",
+            "answer":"Psycho",
+            "answerYoutubeURL":"uR8Mrt1IpXg"
+        },
+        {
+            "questionNumber":2,
+            "questionYoutubeURL":"XGdbaEDVWp0",
+            "questionStartsfrom":6,
+            "hint":"무덤덤",
+            "answer":"Dumb Dumb",
+            "answerYoutubeURL":"XGdbaEDVWp0"
+        },
+        {
+            "questionNumber":3,
+            "questionYoutubeURL":"WyiIGEHQP8o",
+            "questionStartsfrom":10,
+            "hint":"RED",
+            "answer":"빨간맛",
+            "answerYoutubeURL":"WyiIGEHQP8o"
         }
     ]
  }
