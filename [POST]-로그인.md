@@ -4,7 +4,7 @@
 |   POST   | /user/signin | 
 
 ### 📌VIEW CAPTURE
-<img width="500" src="https://user-images.githubusercontent.com/66619693/103509506-a41f8980-4ea6-11eb-84bf-1fc57e7c265b.PNG">
+<img width="500" src="https://user-images.githubusercontent.com/66619693/103510357-720f2700-4ea8-11eb-9aa1-a89739821d93.PNG">
 
 ### 📌REQUEST BODY
 ```
