@@ -3,6 +3,8 @@
 | :------ | :--: | 
 |   POST   | /user/signup | 
 
+### 📌VIEW CAPTURE
+
 ### 📌REQUEST BODY
 ```
 {
