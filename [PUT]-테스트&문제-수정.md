@@ -4,32 +4,47 @@
 |   PUT   | /test/:TestId | 
 ### 📌HEADERS - jwt
 ```
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjEsImlhdCI6MTYwOTY5MzE4MywiZXhwIjoxNjEwNTU3MTgzLCJpc3MiOiJzb3VuZFBpY2tlciJ9.kH5Tat0t-uG-WjJpeuI6JmKNwFTzYPQxy_hFYCelW-g
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYwOTc2MTkyMCwiZXhwIjoxNjEwNjI1OTIwLCJpc3MiOiJzb3VuZFBpY2tlciJ9.xNOlbFSDFCzQOoYysxz-7yRhIcO_yyMpKY6uEjTPLTQ
 ```
 ### 📌REQUEST BODY
 ```
-{
-    "title":"태연수정테스트",
-    "description":"바뀌어라얍",
+ {
+    "title":"레드벨벳 띵곡잔치",
+    "description":"레벨레벨 수정",
     "CategoryId":1,
     "questions":[
         {
             "questionNumber":1,
-            "questionYoutubeURL":"WkdtmT8A2iY",
+            "questionYoutubeURL":"uR8Mrt1IpXg",
             "questionStartsfrom":5,
-            "hint":"why",
-            "answer":"why",
-            "answerYoutubeURL":"WkdtmT8A2iY",
-            "answerStartsfrom":5
+            "hint":"미친사람",
+            "answer":"Psycho",
+            "answerYoutubeURL":"uR8Mrt1IpXg"
+        },
+        {
+            "questionNumber":2,
+            "questionYoutubeURL":"XGdbaEDVWp0",
+            "questionStartsfrom":7,
+            "hint":"무덤덤",
+            "answer":"Dumb Dumb",
+            "answerYoutubeURL":"XGdbaEDVWp0"
+        },
+        {
+            "questionNumber":3,
+            "questionYoutubeURL":"WyiIGEHQP8o",
+            "questionStartsfrom":10,
+            "hint":"색",
+            "answer":"빨간맛",
+            "answerYoutubeURL":"WyiIGEHQP8o"
         }
     ]
-}
+ }
 ```
 ### 📌RESPONSE BODY
 ```
 {
     "status": 200,
     "success": true,
-    "message": "Request 성공"
+    "message": "테스트 수정 성공"
 }
 ```
