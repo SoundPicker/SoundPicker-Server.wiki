@@ -7,6 +7,9 @@ Welcome to the SoundPicker-Server wiki!
 # 📃API 명세서📃
 ## 📌BASE URI: 13.209.53.240:3000/
 ### Main
+| Method | Route | Info |
+|--------|-------|------|
+|  GET   | /main/|[테스트&카테고리 조회](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BGET%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8&%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C)|
 
 ### Test - [준우](https://github.com/KangJunewoo)
 | Method | Route | Info |
