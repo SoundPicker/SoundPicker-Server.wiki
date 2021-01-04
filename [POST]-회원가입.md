@@ -9,9 +9,9 @@
 ### 📌REQUEST BODY
 ```
 {
-    "email": "test@email.com",
+    "email": "soundpicker@email.com",
     "password": "1234",
-    "nickname": "테스트유저"
+    "nickname": "사픽"
 }
 ```
 ### 📌RESPONSE BODY
@@ -21,9 +21,8 @@
     "success": true,
     "message": "회원가입성공",
     "data": {
-        "email": "test@email.com",
-        "password": "X7tY5bZJN83cvoxGnSf0KC4OjCItZym5ChXwO6n+LeSdDWnLYYSkxvuzbtfrNeq631ArgZq84D/7a8jCb8HnUg==",
-        "nickname": "테스트유저"
+        "email": "soundpicker@email.com",
+        "nickname": "사픽"
     }
 }
 ```
