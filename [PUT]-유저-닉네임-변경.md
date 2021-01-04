@@ -4,12 +4,12 @@
 |   PUT   | /user/nickname | 
 ### 📌HEADERS - jwt
 ```
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjEsImlhdCI6MTYwOTY5MzE4MywiZXhwIjoxNjEwNTU3MTgzLCJpc3MiOiJzb3VuZFBpY2tlciJ9.kH5Tat0t-uG-WjJpeuI6JmKNwFTzYPQxy_hFYCelW-g
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYwOTc2MTkyMCwiZXhwIjoxNjEwNjI1OTIwLCJpc3MiOiJzb3VuZFBpY2tlciJ9.xNOlbFSDFCzQOoYysxz-7yRhIcO_yyMpKY6uEjTPLTQ
 ```
 ### 📌REQUEST BODY
 ```
 {
-    "nickname": "테스트유저_바꿈"
+    "nickname": "사피엔스"
 }
 ```
 ### 📌RESPONSE BODY
@@ -20,8 +20,8 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjEsImlhdCI6MTYwOTY5MzE4MywiZXhwIjo
     "success": true,
     "message": "닉네임 변경 성공",
     "data": {
-        "id": 21,
-        "nickname": "테스트유저_바꿈"
+        "id": 31,
+        "nickname": "사피엔스"
     }
 }
 ```
