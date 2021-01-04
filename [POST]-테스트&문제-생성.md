@@ -49,6 +49,6 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYwOTc2MTkyMCwiZXhwIjo
 {
     "status": 200,
     "success": true,
-    "message": "Request 성공"
+    "message": "테스트 생성 성공"
 }
 ```
