@@ -6,7 +6,7 @@
 ### 📌REQUEST BODY
 ```
 {
-    "email": "test@email.com"
+    "email": "soundpicker@email.com"
 }
 ```
 ### 📌RESPONSE BODY
