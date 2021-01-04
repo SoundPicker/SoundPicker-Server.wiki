@@ -2,6 +2,10 @@
 | METHOD  | PATH |
 | :------ | :--: | 
 |   GET   | /user/mypage | 
+
+### 📌VIEW CAPTURE
+<img width="500" src="https://user-images.githubusercontent.com/66619693/103510543-cd411980-4ea8-11eb-83eb-15a10f24f9c1.PNG">
+
 ### 📌HEADERS -jwt
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjEsImlhdCI6MTYwOTY5MzE4MywiZXhwIjoxNjEwNTU3MTgzLCJpc3MiOiJzb3VuZFBpY2tlciJ9.kH5Tat0t-uG-WjJpeuI6JmKNwFTzYPQxy_hFYCelW-g
