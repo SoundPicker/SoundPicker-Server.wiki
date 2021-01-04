@@ -33,3 +33,5 @@ Welcome to the SoundPicker-Server wiki!
 |  PUT   | /user/nickname|[유저 닉네임 변경](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BPUT%5D-%EC%9C%A0%EC%A0%80-%EB%8B%89%EB%84%A4%EC%9E%84-%EB%B3%80%EA%B2%BD)|
 |  PUT   | /user/password|[유저 비밀번호 변경](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BPUT%5D-%EC%9C%A0%EC%A0%80-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD)|
 
+#
+### ✔API 구현 진행상황: 1차 완성 완료
