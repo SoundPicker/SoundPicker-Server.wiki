@@ -17,14 +17,15 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYwOTc2MTkyMCwiZXhwIjo
     "success": true,
     "message": "마이페이지 조회 성공",
     "data": {
-        "id": 21,
-        "email": "test_changed@email.com",
-        "nickname": "테스트유저_바꿈",
+        "id": 31,
+        "email": "sapiens@email.com",
+        "nickname": "사피엔스",
         "Tests": [
             {
-                "id": 54,
-                "title": "태연수정테스트",
-                "description": "바뀌어라얍"
+                "id": 72,
+                "title": "레드벨벳 띵곡잔치",
+                "description": "레벨레벨 수정",
+                "generated": 1
             }
         ]
     }
