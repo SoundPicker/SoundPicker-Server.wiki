@@ -4,7 +4,7 @@
 |   PUT   | /user/email | 
 ### 📌HEADERS - jwt
 ```
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYxMDAxNjg5MywiZXhwIjoxNjEwODgwODkzLCJpc3MiOiJzb3VuZFBpY2tlciJ9.ZyqJ7YaccSGGimwwxBn9XGRfwJlItw5DmlI0VSoYhTA
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYxMDAxNzMwMiwiZXhwIjoxNjEwODgxMzAyLCJpc3MiOiJzb3VuZFBpY2tlciJ9.TIpgrP2-_a-ZMroP7s-7-v3hngiiZ3RnO7z-tTLNhC0
 ```
 ### 📌REQUEST BODY
 ```
