@@ -4,7 +4,7 @@
 |   PUT   | /user/password | 
 ### 📌HEADERS - jwt
 ```
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYwOTc2MTkyMCwiZXhwIjoxNjEwNjI1OTIwLCJpc3MiOiJzb3VuZFBpY2tlciJ9.xNOlbFSDFCzQOoYysxz-7yRhIcO_yyMpKY6uEjTPLTQ
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImlhdCI6MTYxMDAxNjg5MywiZXhwIjoxNjEwODgwODkzLCJpc3MiOiJzb3VuZFBpY2tlciJ9.ZyqJ7YaccSGGimwwxBn9XGRfwJlItw5DmlI0VSoYhTA
 ```
 ### 📌REQUEST BODY
 ```
