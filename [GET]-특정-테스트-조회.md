@@ -1,4 +1,4 @@
-## 전체 테스트
+## 특정 테스트
 | METHOD  | PATH |
 | :------ | :--: | 
 |   GET   | /test/:TestId | 
