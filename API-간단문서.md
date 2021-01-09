@@ -136,15 +136,6 @@
 ```
 
 <br><br>
-#### PUT /user/logout
-: 로그아웃
-```js
-// request : token
-// response : OK / Error
-```
-
-
-<br><br>
 #### GET /user/mypage
 : 마이페이지 조회
 ```js
