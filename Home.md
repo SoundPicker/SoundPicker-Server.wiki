@@ -14,9 +14,10 @@ Welcome to the SoundPicker-Server wiki!
 | Method | Route | Info |
 |--------|-------|------|
 |  GET   | /test/|[전체 테스트 조회](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BGET%5D-%EC%A0%84%EC%B2%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)|
-|  GET  | /test/:TestId | [특정 테스트 조회](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BGET%5D-%ED%8A%B9%EC%A0%95-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) | |
+|  GET   | /test/:TestId | [특정 테스트 조회](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BGET%5D-%ED%8A%B9%EC%A0%95-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) |
+|  GET   | /test/:TestId/updatepage | [특정 테스트 조회 - 수정페이지](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BGET%5D-%ED%8A%B9%EC%A0%95-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C---%EC%88%98%EC%A0%95%ED%8E%98%EC%9D%B4%EC%A7%80%EC%9A%A9) |
 |  GET   | /test/recommendation |[상위 6개 테스트 조회](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BGET%5D-%EC%83%81%EC%9C%84-6%EA%B0%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)|
-|  POST   | /test/|[테스트&문제 생성](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BPOST%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8&%EB%AC%B8%EC%A0%9C-%EC%83%9D%EC%84%B1)|
+|  POST  | /test/|[테스트&문제 생성](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BPOST%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8&%EB%AC%B8%EC%A0%9C-%EC%83%9D%EC%84%B1)|
 |  PUT   | /test/:TestId|[테스트&문제 수정](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BPUT%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8&%EB%AC%B8%EC%A0%9C-%EC%88%98%EC%A0%95)|
 |  DEL   | /test/:TestId|[테스트 숨기기](https://github.com/SoundPicker/SoundPicker-Server/wiki/%5BDEL%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%88%A8%EA%B8%B0%EA%B8%B0)|
 
