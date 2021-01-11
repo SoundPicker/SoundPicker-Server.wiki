@@ -3,6 +3,7 @@
 * email : VARCHAR(50)
 * password : VARCHAR(200)
 * nickname : VARCHAR(50)
+* salt : VARCHAR(200)
 
 ## test
 * id : INT(11)
@@ -13,6 +14,8 @@
 * questionCount : INT(11)
 * visitCount : INT(11)
 * hidden : TINYINT(1)
+* generated : TINYINT(1)
+* finishCount : INT(11)
 
 ## question
 * id : INT(11)
@@ -26,6 +29,7 @@
 * sound3Url : VARCHAR(512)
 * answerYoutubeUrl : VARCHAR(512)
 * answerStartsFrom : INT(11)
+* questionNumber : INT(11)
 
 ## category
 * id : INT(11)
